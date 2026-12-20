@@ -1,5 +1,5 @@
 ## Hi there 👋
-## A Pasionate Full stack NodeJs Developer
+## A Passionate Full stack NodeJs Developer
 - 🔭 I’m currently working on experbunch.com
 - 📫 How to reach me: zeeshanislami786@gmail.com
 - 😄 Pronouns: Zeeshan
