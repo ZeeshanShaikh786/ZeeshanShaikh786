@@ -15,6 +15,13 @@
 ![](https://streak-stats.demolab.com/?user=ZeeshanShaikh786&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ZeeshanShaikh786&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
+</div><br>
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
+
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=ZeeshanShaikh786&theme=dark&no-frame=false&no-bg=true&margin-w=4)
 
